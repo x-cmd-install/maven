@@ -14,12 +14,12 @@ x install maven
 
 ## Code insight
 
-Total: **379,569** lines of code across **6839** files in the top 5 languages.
+Total: **380,001** lines of code across **6842** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 273,883 | 130,836 | 55,879 | 3487 |
-| Xml | 98,322 | 43,701 | 8,805 | 3304 |
+| Java | 274,312 | 130,964 | 55,969 | 3490 |
+| Xml | 98,325 | 43,706 | 8,807 | 3304 |
 | Velocity | 5,237 | 291 | 448 | 27 |
 | Sh | 1,171 | 607 | 250 | 14 |
 | Batch | 702 | 0 | 89 | 7 |
@@ -43,26 +43,45 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `maven-3.10.2` (2026-11-22)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-01
 
 ## Popularity
 
-- **Stars**: 5,391 · **Forks**: 3,074 · **Open issues**: 8,848 · **Contributors**: 280
+- **Stars**: 5,390 · **Forks**: 3,076 · **Open issues**: 8,851 · **Contributors**: 281
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 3812 · **Open PRs**: 89 · **Closed issues**: 8274 · **Open issues**: 574 · **Commits**: 16791
+- **Releases**: 38 · **Merged PRs**: 3834 · **Open PRs**: 89 · **Closed issues**: 8274 · **Open issues**: 577 · **Commits**: 16802
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 266 | 31 | 35 | 25 | 142 |
-| last60d | 2026-10-01 | 3 | 571 | 37 | 94 | 56 | 327 |
-| 90d | 2026-09-01 | 4 | 810 | 43 | 122 | 61 | 442 |
-| last180d | 2026-06-03 | 6 | 1378 | 52 | 238 | 66 | 853 |
-| 360d | 2025-12-05 | 11 | 1831 | 62 | 324 | 70 | 1075 |
-| last720d | 2024-12-10 | 17 | 2693 | 72 | 1198 | 124 | 1528 |
+| 30d | 2026-11-01 | 2 | 288 | 30 | 35 | 28 | 155 |
+| last60d | 2026-10-02 | 2 | 586 | 37 | 93 | 59 | 340 |
+| 90d | 2026-09-02 | 4 | 814 | 43 | 122 | 64 | 455 |
+| last180d | 2026-06-04 | 6 | 1384 | 52 | 238 | 69 | 866 |
+| 360d | 2025-12-06 | 11 | 1852 | 62 | 324 | 73 | 1088 |
+| last720d | 2024-12-11 | 17 | 2711 | 72 | 1186 | 127 | 1538 |
+
+## Distribution status
+
+Reported by **250** distros on [repology.org](https://repology.org/project/maven). **17** are ✅ on the latest upstream release, **145** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `3.9.16` | ⚠️ outdated |
+| Debian 14 | `3.9.16` | ⚠️ outdated |
+| Debian 13 | `3.9.9` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.9.12` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.8.7` | ⚠️ outdated |
+| Arch | `3.10.0` | ⚠️ outdated |
+| Homebrew | `3.10.2` | ✅ latest |
+| Fedora rawhide | `3.9.11` | ⚠️ outdated |
+| Nix unstable | `3.10.2` | ✅ latest |
+| Void | `3.9.10` | ⚠️ outdated |
+| Alpine edge | `3.10.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `3.10.2` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +92,4 @@ Install metadata for maven lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:19:49Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:01:26Z._
