@@ -1,65 +1,4 @@
 - repo: eurolinux_8
-  subrepo: powertools
-  srcname: maven
-  visiblename: maven
-  version: 3.5.4
-  origversion: 1:3.5.4-5.module+el8+2598+06babf2e
-  status: legacy
-  summary: Java project management and project comprehension tool
-  licenses:
-    - ASL 2.0 and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: openeuler_20_03_lts_sp4
-  srcname: maven
-  visiblename: maven
-  version: 3.5.4
-  origversion: 1:3.5.4-12.oe2003sp4
-  status: outdated
-  summary: Java project management and project comprehension tool
-  licenses:
-    - ASL 2.0 and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: openeuler_20_03_lts_sp4
-  srcname: maven2
-  visiblename: maven2
-  version: 2.2.1
-  origversion: 2.2.1-60.oe2003sp4
-  status: legacy
-  summary: Software project management and comprehension tool
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: maven
-  binnames:
-    - libmaven3-core-java
-    - maven
-  visiblename: maven
-  version: 3.6.3
-  origversion: 3.6.3-5
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - ebourg@apache.org
-    - skitt@debian.org
-  categories:
-    - java
-  vulnerable: true
-- repo: homebrew
-  srcname: maven
-  visiblename: maven
-  version: 3.10.2
-  origversion: null
-  status: newest
-  summary: Java-based project management
-- repo: eurolinux_8
   subrepo: appstream
   srcname: maven
   visiblename: maven
@@ -87,24 +26,13 @@
   srcname: org.apache.Maven
   binname: org.apache.Maven
   visiblename: Maven
-  version: 3.9.12
+  version: 3.8.6
   origversion: null
-  status: outdated
+  status: legacy
   licenses:
     - Apache License 2.0
   categories:
     - Development
-- repo: openindiana
-  subrepo: hipster
-  srcname: maven
-  binname: developer/build/maven
-  visiblename: maven
-  version: 3.9.16
-  origversion: null
-  status: outdated
-  summary: Apache Maven is a software project management and comprehension tool
-  categories:
-    - Development/Java
 - repo: eurolinux_9
   subrepo: appstream
   srcname: maven
@@ -160,17 +88,105 @@
     - ASL 2.0 and MIT
   categories:
     - Unspecified
-- repo: arch
-  subrepo: extra
-  srcname: maven
-  binname: maven
-  visiblename: maven
-  version: 3.10.0
-  origversion: 3.10.0-1
+- repo: npackd_stable
+  srcname: org.apache.Maven
+  binname: org.apache.Maven
+  visiblename: Maven
+  version: 3.8.7
+  origversion: null
   status: outdated
-  summary: Java project management and project comprehension tool
   licenses:
-    - Apache-2.0
+    - Apache License 2.0
+  categories:
+    - Development
+- repo: npackd_stable
+  srcname: org.apache.Maven
+  binname: org.apache.Maven
+  visiblename: Maven
+  version: 3.9.4
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+- repo: npackd_stable
+  srcname: org.apache.Maven
+  binname: org.apache.Maven
+  visiblename: Maven
+  version: 3.9.5
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+- repo: npackd_stable
+  srcname: org.apache.Maven
+  binname: org.apache.Maven
+  visiblename: Maven
+  version: 3.9.6
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+- repo: npackd_stable
+  srcname: org.apache.Maven
+  binname: org.apache.Maven
+  visiblename: Maven
+  version: 3.9.7
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+- repo: openindiana
+  subrepo: hipster
+  srcname: maven
+  binname: developer/build/maven
+  visiblename: maven
+  version: 3.9.16
+  origversion: null
+  status: outdated
+  summary: Apache Maven is a software project management and comprehension tool
+  categories:
+    - Development/Java
+- repo: npackd_stable
+  srcname: org.apache.Maven
+  binname: org.apache.Maven
+  visiblename: Maven
+  version: 3.9.8
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+- repo: npackd_stable
+  srcname: org.apache.Maven
+  binname: org.apache.Maven
+  visiblename: Maven
+  version: 3.9.9
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+- repo: npackd_stable
+  srcname: org.apache.Maven
+  binname: org.apache.Maven
+  visiblename: Maven
+  version: 3.9.10
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
 - repo: arch_testing
   subrepo: extra-testing
   srcname: maven
@@ -182,31 +198,43 @@
   summary: Java project management and project comprehension tool
   licenses:
     - Apache-2.0
-- repo: alpine_3_19
+- repo: npackd_stable
+  srcname: org.apache.Maven
+  binname: org.apache.Maven
+  visiblename: Maven
+  version: 3.9.11
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+- repo: alpine_3_21
   subrepo: community
   srcname: maven
   binname: maven
   visiblename: maven
-  version: 3.9.5
-  origversion: 3.9.5-r0
+  version: 3.9.9
+  origversion: 3.9.9-r0
   status: outdated
   summary: Java project management and project comprehension tool
   maintainers:
     - developer@it-offshore.co.uk
   licenses:
     - Apache-2.0
-- repo: aosc
-  srcname: lang-java/apache-maven
-  binname: apache-maven
-  visiblename: apache-maven
+- repo: alpine_3_22
+  subrepo: community
+  srcname: maven
+  binname: maven
+  visiblename: maven
   version: 3.9.9
-  origversion: null
+  origversion: 3.9.9-r0
   status: outdated
   summary: Java project management and project comprehension tool
   maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - devel
+    - developer@it-offshore.co.uk
+  licenses:
+    - Apache-2.0
 - repo: apertis_v2024
   subrepo: v2024/development
   srcname: maven
@@ -235,35 +263,34 @@
     - pkg-java-maintainers@lists.alioth.debian.org
     - ebourg@apache.org
     - skitt@debian.org
-- repo: exherbo
-  subrepo: java
-  srcname: dev-java/maven
-  visiblename: dev-java/maven
-  version: 3.9.16
-  origversion: null
-  status: outdated
-  summary: Apache Maven - Project Management and Comprehension Tool
-  maintainers:
-    - fallback-mnt-exherbo@repology
-  categories:
-    - dev-java
-- repo: altsisyphus
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: maven
   binnames:
+    - libmaven3-core-java
     - maven
-    - maven-javadoc
-    - maven-lib
   visiblename: maven
   version: 3.9.16
-  origversion: 1:3.9.16-alt3
+  origversion: 3.9.16-1
   status: outdated
-  summary: Apache Maven core
   maintainers:
-    - xeno@altlinux.org
-  licenses:
-    - Apache-2.0 and MIT
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - ebourg@apache.org
+    - skitt@debian.org
   categories:
-    - Development/Java
+    - java
+- repo: freebsd
+  srcname: devel/maven38
+  binname: maven38
+  visiblename: devel/maven38
+  version: 3.8.9
+  origversion: 3.8.9_4
+  status: legacy
+  summary: Java project management tool
+  maintainers:
+    - michaelo@apache.org
+  categories:
+    - devel
 - repo: aerynos
   srcname: maven
   visiblename: maven
@@ -345,22 +372,19 @@
     - developer@it-offshore.co.uk
   licenses:
     - Apache-2.0
-- repo: devuan_unstable
-  subrepo: unstable/main
+- repo: alpine_3_19
+  subrepo: community
   srcname: maven
-  binnames:
-    - libmaven3-core-java
-    - maven
+  binname: maven
   visiblename: maven
-  version: 3.9.16
-  origversion: 3.9.16-1
+  version: 3.9.5
+  origversion: 3.9.5-r0
   status: outdated
+  summary: Java project management and project comprehension tool
   maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - ebourg@apache.org
-    - skitt@debian.org
-  categories:
-    - java
+    - developer@it-offshore.co.uk
+  licenses:
+    - Apache-2.0
 - repo: alpine_3_20
   subrepo: community
   srcname: maven
@@ -374,30 +398,15 @@
     - developer@it-offshore.co.uk
   licenses:
     - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
+- repo: arch
+  subrepo: extra
   srcname: maven
   binname: maven
   visiblename: maven
-  version: 3.9.9
-  origversion: 3.9.9-r0
+  version: 3.10.0
+  origversion: 3.10.0-1
   status: outdated
   summary: Java project management and project comprehension tool
-  maintainers:
-    - developer@it-offshore.co.uk
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: maven
-  binname: maven
-  visiblename: maven
-  version: 3.9.9
-  origversion: 3.9.9-r0
-  status: outdated
-  summary: Java project management and project comprehension tool
-  maintainers:
-    - developer@it-offshore.co.uk
   licenses:
     - Apache-2.0
 - repo: alpine_3_23
@@ -420,6 +429,19 @@
   visiblename: maven
   version: 3.9.16
   origversion: 3.9.16-r0
+  status: outdated
+  summary: Java project management and project comprehension tool
+  maintainers:
+    - developer@it-offshore.co.uk
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: maven
+  binname: maven
+  visiblename: maven
+  version: 3.10.1
+  origversion: 3.10.1-r0
   status: outdated
   summary: Java project management and project comprehension tool
   maintainers:
@@ -456,6 +478,50 @@
     - Apache-2.0 and MIT
   categories:
     - Development/Java
+- repo: altsisyphus
+  srcname: maven4
+  binnames:
+    - maven4-lib
+  visiblename: maven4
+  version: 4.0.0
+  origversion: 4.0.0-alt0.1
+  status: untrusted
+  summary: Apache Maven 4 libraries for embedded clients
+  maintainers:
+    - xeno@altlinux.org
+  licenses:
+    - Apache-2.0
+  categories:
+    - Development/Java
+- repo: altsisyphus
+  srcname: maven
+  binnames:
+    - maven
+    - maven-javadoc
+    - maven-lib
+  visiblename: maven
+  version: 3.9.16
+  origversion: 1:3.9.16-alt3
+  status: outdated
+  summary: Apache Maven core
+  maintainers:
+    - xeno@altlinux.org
+  licenses:
+    - Apache-2.0 and MIT
+  categories:
+    - Development/Java
+- repo: aosc
+  srcname: lang-java/apache-maven
+  binname: apache-maven
+  visiblename: apache-maven
+  version: 3.9.9
+  origversion: null
+  status: outdated
+  summary: Java project management and project comprehension tool
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - devel
 - repo: artix
   subrepo: world
   srcname: maven
@@ -493,22 +559,6 @@
     - ASL 2.0 and MIT
   categories:
     - Unspecified
-- repo: deepin_25
-  subrepo: main
-  srcname: maven
-  binnames:
-    - libmaven3-core-java
-    - maven
-  visiblename: maven
-  version: 3.9.9
-  origversion: 3.9.9-1deepin1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - ebourg@apache.org
-    - skitt@debian.org
-  categories:
-    - misc
 - repo: centos_stream_9
   subrepo: AppStream
   srcname: maven
@@ -794,6 +844,34 @@
     - skitt@debian.org
   categories:
     - java
+- repo: deepin_25
+  subrepo: main
+  srcname: maven
+  binnames:
+    - libmaven3-core-java
+    - maven
+  visiblename: maven
+  version: 3.9.9
+  origversion: 3.9.9-1deepin1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - ebourg@apache.org
+    - skitt@debian.org
+  categories:
+    - misc
+- repo: exherbo
+  subrepo: java
+  srcname: dev-java/maven
+  visiblename: dev-java/maven
+  version: 3.9.16
+  origversion: null
+  status: outdated
+  summary: Apache Maven - Project Management and Comprehension Tool
+  maintainers:
+    - fallback-mnt-exherbo@repology
+  categories:
+    - dev-java
 - repo: fedora_40
   subrepo: release
   srcname: maven
@@ -956,9 +1034,9 @@
   srcname: org.apache.Maven
   binname: org.apache.Maven
   visiblename: Maven
-  version: 3.8.6
+  version: 3.9.12
   origversion: null
-  status: legacy
+  status: outdated
   licenses:
     - Apache License 2.0
   categories:
@@ -985,18 +1063,6 @@
   version: 3.10.0
   origversion: 3.10.0_1
   status: outdated
-  summary: Java project management tool
-  maintainers:
-    - michaelo@apache.org
-  categories:
-    - devel
-- repo: freebsd
-  srcname: devel/maven38
-  binname: maven38
-  visiblename: devel/maven38
-  version: 3.8.9
-  origversion: 3.8.9_4
-  status: legacy
   summary: Java project management tool
   maintainers:
     - michaelo@apache.org
@@ -1073,6 +1139,13 @@
   origversion: null
   status: outdated
   summary: Build system
+- repo: homebrew
+  srcname: maven
+  visiblename: maven
+  version: 3.10.2
+  origversion: null
+  status: newest
+  summary: Java-based project management
 - repo: kali_rolling
   subrepo: main
   srcname: maven
@@ -1488,105 +1561,6 @@
     - sean@msgilligan.com
   licenses:
     - Apache-2.0
-- repo: npackd_stable
-  srcname: org.apache.Maven
-  binname: org.apache.Maven
-  visiblename: Maven
-  version: 3.8.7
-  origversion: null
-  status: outdated
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: org.apache.Maven
-  binname: org.apache.Maven
-  visiblename: Maven
-  version: 3.9.4
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: org.apache.Maven
-  binname: org.apache.Maven
-  visiblename: Maven
-  version: 3.9.5
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: org.apache.Maven
-  binname: org.apache.Maven
-  visiblename: Maven
-  version: 3.9.6
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: org.apache.Maven
-  binname: org.apache.Maven
-  visiblename: Maven
-  version: 3.9.7
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: org.apache.Maven
-  binname: org.apache.Maven
-  visiblename: Maven
-  version: 3.9.8
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: org.apache.Maven
-  binname: org.apache.Maven
-  visiblename: Maven
-  version: 3.9.9
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: org.apache.Maven
-  binname: org.apache.Maven
-  visiblename: Maven
-  version: 3.9.10
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-- repo: npackd_stable
-  srcname: org.apache.Maven
-  binname: org.apache.Maven
-  visiblename: Maven
-  version: 3.9.11
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
 - repo: openbsd
   srcname: devel/maven
   binname: maven
@@ -1852,7 +1826,7 @@
   categories:
     - Development/Tools/Building
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: maven
   binnames:
     - libmaven3-core-java
@@ -1868,7 +1842,7 @@
   categories:
     - java
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: maven
   binnames:
     - libmaven3-core-java
@@ -2301,38 +2275,13 @@
   summary: build automation tool used primarily for Java projects
   licenses:
     - Apache License 2.0
-- repo: ibmi
-  srcname: maven
-  visiblename: maven
-  version: 3.6.0
-  origversion: 3.6.0-2
-  status: outdated
-  summary: Apache Maven
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: eurolinux_8
-  subrepo: appstream
+  subrepo: powertools
   srcname: maven
   visiblename: maven
-  version: 3.6.2
-  origversion: 1:3.6.2-5.module+el8.3.0+6804+157bd82e
-  status: outdated
-  summary: Java project management and project comprehension tool
-  licenses:
-    - ASL 2.0 and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: maven
-  visiblename: maven
-  version: 3.6.2
-  origversion: 1:3.6.2-6.module+el8.4.0+9250+1786af37
-  status: outdated
+  version: 3.5.4
+  origversion: 1:3.5.4-5.module+el8+2598+06babf2e
+  status: legacy
   summary: Java project management and project comprehension tool
   licenses:
     - ASL 2.0 and MIT
@@ -2390,15 +2339,33 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: openeuler_20_03_lts_sp3
-  srcname: maven2
-  visiblename: maven2
-  version: 2.2.1
-  origversion: 2.2.1-60.oe1
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: maven
+  binnames:
+    - libmaven3-core-java
+    - maven
+  visiblename: maven
+  version: 3.6.3
+  origversion: 3.6.3-5
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - ebourg@apache.org
+    - skitt@debian.org
+  categories:
+    - java
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: maven
+  visiblename: maven
+  version: 3.5.4
+  origversion: 1:3.5.4-5.module+el8+2452+b359bfcd
   status: legacy
-  summary: Software project management and comprehension tool
+  summary: Java project management and project comprehension tool
   licenses:
-    - ASL 2.0
+    - ASL 2.0 and MIT
   categories:
     - Unspecified
   vulnerable: true
@@ -2421,22 +2388,18 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: devuan_4_0
-  subrepo: chimaera/main
+- repo: eurolinux_8
+  subrepo: appstream
   srcname: maven
-  binnames:
-    - libmaven3-core-java
-    - maven
   visiblename: maven
-  version: 3.6.3
-  origversion: 3.6.3-5
+  version: 3.6.2
+  origversion: 1:3.6.2-6.module+el8.4.0+9250+1786af37
   status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - ebourg@apache.org
-    - skitt@debian.org
+  summary: Java project management and project comprehension tool
+  licenses:
+    - ASL 2.0 and MIT
   categories:
-    - java
+    - Unspecified
   vulnerable: true
 - repo: apertis_v2023
   subrepo: v2023/sdk
@@ -2452,32 +2415,6 @@
     - pkg-java-maintainers@lists.alioth.debian.org
     - ebourg@apache.org
     - skitt@debian.org
-  vulnerable: true
-- repo: alt_p11
-  srcname: maven2
-  binnames:
-    - maven-artifact
-    - maven-artifact-manager
-    - maven-model
-    - maven-monitor
-    - maven-plugin-descriptor
-    - maven-plugin-registry
-    - maven-profile
-    - maven-project
-    - maven-settings
-    - maven-toolchain
-    - maven2-javadoc
-  visiblename: maven2
-  version: 2.2.1
-  origversion: 1:2.2.1-alt6_66jpp11
-  status: legacy
-  summary: Java project management and project comprehension tool
-  maintainers:
-    - viy@altlinux.org
-  licenses:
-    - ASL 2.0
-  categories:
-    - Development/Java
   vulnerable: true
 - repo: almalinux_8
   subrepo: AppStream
@@ -2549,6 +2486,32 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: alt_p11
+  srcname: maven2
+  binnames:
+    - maven-artifact
+    - maven-artifact-manager
+    - maven-model
+    - maven-monitor
+    - maven-plugin-descriptor
+    - maven-plugin-registry
+    - maven-profile
+    - maven-project
+    - maven-settings
+    - maven-toolchain
+    - maven2-javadoc
+  visiblename: maven2
+  version: 2.2.1
+  origversion: 1:2.2.1-alt6_66jpp11
+  status: legacy
+  summary: Java project management and project comprehension tool
+  maintainers:
+    - viy@altlinux.org
+  licenses:
+    - ASL 2.0
+  categories:
+    - Development/Java
+  vulnerable: true
 - repo: altsisyphus
   srcname: maven2
   binnames:
@@ -2596,6 +2559,19 @@
   summary: Java project management and project comprehension tool
   licenses:
     - ASL 2.0 and MIT and BSD
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: maven
+  visiblename: maven
+  version: 3.6.2
+  origversion: 1:3.6.2-5.module+el8.3.0+6804+157bd82e
+  status: outdated
+  summary: Java project management and project comprehension tool
+  licenses:
+    - ASL 2.0 and MIT
   categories:
     - Unspecified
   vulnerable: true
@@ -2686,6 +2662,66 @@
     - Unspecified
   vulnerable: true
 - repo: centos_stream_8
+  subrepo: PowerTools
+  srcname: maven
+  visiblename: maven
+  version: 3.5.4
+  origversion: 1:3.5.4-5.module_el8.0.0+30+832da3a1
+  status: legacy
+  summary: Java project management and project comprehension tool
+  maintainers:
+    - bugs@centos.org
+  licenses:
+    - ASL 2.0 and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: centos_stream_8
+  subrepo: PowerTools
+  srcname: maven
+  visiblename: maven
+  version: 3.5.4
+  origversion: 1:3.5.4-5.module_el8.5.0+922+9f7ad99e
+  status: legacy
+  summary: Java project management and project comprehension tool
+  maintainers:
+    - bugs@centos.org
+  licenses:
+    - ASL 2.0 and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: centos_stream_8
+  subrepo: PowerTools
+  srcname: maven2
+  visiblename: maven2
+  version: 2.2.1
+  origversion: 2.2.1-59.module_el8.0.0+30+832da3a1
+  status: legacy
+  summary: Java project management and project comprehension tool
+  maintainers:
+    - bugs@centos.org
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: centos_stream_8
+  subrepo: PowerTools
+  srcname: maven2
+  visiblename: maven2
+  version: 2.2.1
+  origversion: 2.2.1-59.module_el8.5.0+922+9f7ad99e
+  status: legacy
+  summary: Java project management and project comprehension tool
+  maintainers:
+    - bugs@centos.org
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: centos_stream_8
   subrepo: AppStream
   srcname: maven
   visiblename: maven
@@ -2760,79 +2796,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: maven
-  visiblename: maven
-  version: 3.5.4
-  origversion: 1:3.5.4-5.module+el8+2452+b359bfcd
-  status: legacy
-  summary: Java project management and project comprehension tool
-  licenses:
-    - ASL 2.0 and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: centos_stream_8
-  subrepo: PowerTools
-  srcname: maven
-  visiblename: maven
-  version: 3.5.4
-  origversion: 1:3.5.4-5.module_el8.0.0+30+832da3a1
-  status: legacy
-  summary: Java project management and project comprehension tool
-  maintainers:
-    - bugs@centos.org
-  licenses:
-    - ASL 2.0 and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: centos_stream_8
-  subrepo: PowerTools
-  srcname: maven
-  visiblename: maven
-  version: 3.5.4
-  origversion: 1:3.5.4-5.module_el8.5.0+922+9f7ad99e
-  status: legacy
-  summary: Java project management and project comprehension tool
-  maintainers:
-    - bugs@centos.org
-  licenses:
-    - ASL 2.0 and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: centos_stream_8
-  subrepo: PowerTools
-  srcname: maven2
-  visiblename: maven2
-  version: 2.2.1
-  origversion: 2.2.1-59.module_el8.0.0+30+832da3a1
-  status: legacy
-  summary: Java project management and project comprehension tool
-  maintainers:
-    - bugs@centos.org
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: centos_stream_8
-  subrepo: PowerTools
-  srcname: maven2
-  visiblename: maven2
-  version: 2.2.1
-  origversion: 2.2.1-59.module_el8.5.0+922+9f7ad99e
-  status: legacy
-  summary: Java project management and project comprehension tool
-  maintainers:
-    - bugs@centos.org
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: centos_stream_9
   subrepo: AppStream
   srcname: maven
@@ -2898,6 +2861,18 @@
   licenses:
     - Apache License 2.0
   vulnerable: true
+- repo: ibmi
+  srcname: maven
+  visiblename: maven
+  version: 3.6.0
+  origversion: 3.6.0-2
+  status: outdated
+  summary: Apache Maven
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: macports
   srcname: java/maven2
   binname: maven2
@@ -2953,6 +2928,42 @@
   summary: Java project management and project comprehension tool
   licenses:
     - ASL 2.0 and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: openeuler_20_03_lts_sp3
+  srcname: maven2
+  visiblename: maven2
+  version: 2.2.1
+  origversion: 2.2.1-60.oe1
+  status: legacy
+  summary: Software project management and comprehension tool
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: openeuler_20_03_lts_sp4
+  srcname: maven
+  visiblename: maven
+  version: 3.5.4
+  origversion: 1:3.5.4-12.oe2003sp4
+  status: outdated
+  summary: Java project management and project comprehension tool
+  licenses:
+    - ASL 2.0 and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: openeuler_20_03_lts_sp4
+  srcname: maven2
+  visiblename: maven2
+  version: 2.2.1
+  origversion: 2.2.1-60.oe2003sp4
+  status: legacy
+  summary: Software project management and comprehension tool
+  licenses:
+    - ASL 2.0
   categories:
     - Unspecified
   vulnerable: true
@@ -3291,6 +3302,23 @@
   summary: Apache Maven is a software project management and comprehension tool.
   categories:
     - Development/Java
+  vulnerable: true
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: maven
+  binnames:
+    - libmaven3-core-java
+    - maven
+  visiblename: maven
+  version: 3.6.3
+  origversion: 3.6.3-5
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - ebourg@apache.org
+    - skitt@debian.org
+  categories:
+    - java
   vulnerable: true
 - repo: raspbian_oldstable
   subrepo: main
@@ -3683,23 +3711,6 @@
     - universe/java
   vulnerable: true
 - repo: ubuntu_20_04
-  subrepo: focal-updates/universe
-  srcname: maven
-  binnames:
-    - libmaven3-core-java
-    - maven
-  visiblename: maven
-  version: 3.6.3
-  origversion: 3.6.3-1ubuntu0.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - ebourg@apache.org
-    - skitt@debian.org
-  categories:
-    - universe/java
-  vulnerable: true
-- repo: ubuntu_20_04
   subrepo: focal/universe
   srcname: maven
   binnames:
@@ -3711,6 +3722,23 @@
   status: outdated
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
+    - ebourg@apache.org
+    - skitt@debian.org
+  categories:
+    - universe/java
+  vulnerable: true
+- repo: ubuntu_20_04
+  subrepo: focal-updates/universe
+  srcname: maven
+  binnames:
+    - libmaven3-core-java
+    - maven
+  visiblename: maven
+  version: 3.6.3
+  origversion: 3.6.3-1ubuntu0.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
     - ebourg@apache.org
     - skitt@debian.org
   categories:
