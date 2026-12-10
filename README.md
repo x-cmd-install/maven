@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `maven-3.10.2` (2026-11-22)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-10
 
 ## Popularity
 
-- **Stars**: 5,396 · **Forks**: 3,083 · **Open issues**: 8,858 · **Contributors**: 280
+- **Stars**: 5,395 · **Forks**: 3,083 · **Open issues**: 8,858 · **Contributors**: 280
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 3872 · **Open PRs**: 101 · **Closed issues**: 8278 · **Open issues**: 580 · **Commits**: 16814
+- **Releases**: 38 · **Merged PRs**: 3881 · **Open PRs**: 110 · **Closed issues**: 8279 · **Open issues**: 579 · **Commits**: 16816
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 2 | 224 | 39 | 25 | 20 | 102 |
-| last60d | 2026-10-10 | 2 | 584 | 49 | 81 | 60 | 320 |
-| 90d | 2026-09-10 | 4 | 798 | 53 | 121 | 66 | 453 |
-| last180d | 2026-06-12 | 6 | 1410 | 65 | 242 | 72 | 863 |
-| 360d | 2025-12-14 | 11 | 1866 | 74 | 324 | 76 | 1087 |
-| last720d | 2024-12-19 | 16 | 2724 | 84 | 1137 | 129 | 1519 |
+| 30d | 2026-11-10 | 2 | 219 | 49 | 24 | 20 | 104 |
+| last60d | 2026-10-11 | 2 | 589 | 58 | 78 | 60 | 322 |
+| 90d | 2026-09-11 | 4 | 806 | 63 | 120 | 66 | 455 |
+| last180d | 2026-06-13 | 6 | 1411 | 75 | 242 | 72 | 865 |
+| 360d | 2025-12-15 | 11 | 1863 | 84 | 323 | 76 | 1089 |
+| last720d | 2024-12-20 | 16 | 2729 | 94 | 1116 | 128 | 1519 |
 
 ## Distribution status
 
@@ -92,4 +92,4 @@ Install metadata for maven lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:03:04Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:16:55Z._
