@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,394 · **Forks**: 3,044 · **Open issues**: 8,862 · **Contributors**: 280
+- **Stars**: 5,395 · **Forks**: 3,044 · **Open issues**: 8,862 · **Contributors**: 280
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 3904 · **Open PRs**: 128 · **Closed issues**: 8281 · **Open issues**: 581 · **Commits**: 16827
+- **Releases**: 39 · **Merged PRs**: 3904 · **Open PRs**: 129 · **Closed issues**: 8281 · **Open issues**: 581 · **Commits**: 16827
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 3 | 192 | 65 | 18 | 19 | 69 |
-| last60d | 2026-10-16 | 3 | 487 | 75 | 64 | 42 | 276 |
-| 90d | 2026-09-16 | 5 | 775 | 82 | 117 | 68 | 418 |
-| last180d | 2026-06-18 | 7 | 1391 | 93 | 236 | 75 | 824 |
-| 360d | 2025-12-20 | 11 | 1879 | 102 | 320 | 79 | 1098 |
-| last720d | 2024-12-25 | 17 | 2744 | 112 | 1104 | 130 | 1522 |
+| 30d | 2026-11-16 | 2 | 186 | 65 | 18 | 18 | 69 |
+| last60d | 2026-10-17 | 3 | 475 | 75 | 62 | 42 | 276 |
+| 90d | 2026-09-17 | 5 | 762 | 83 | 116 | 68 | 418 |
+| last180d | 2026-06-19 | 7 | 1379 | 94 | 236 | 75 | 824 |
+| 360d | 2025-12-21 | 11 | 1877 | 103 | 318 | 79 | 1098 |
+| last720d | 2024-12-26 | 17 | 2744 | 113 | 1104 | 130 | 1522 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for maven lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:26:46Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:14:08Z._
