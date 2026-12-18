@@ -14,11 +14,11 @@ x install maven
 
 ## Code insight
 
-Total: **378,898** lines of code across **6816** files in the top 5 languages.
+Total: **378,906** lines of code across **6816** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 273,340 | 130,477 | 55,658 | 3467 |
+| Java | 273,348 | 130,477 | 55,658 | 3467 |
 | Xml | 98,194 | 43,669 | 8,794 | 3301 |
 | Velocity | 5,237 | 291 | 448 | 27 |
 | Sh | 1,171 | 607 | 250 | 14 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `maven-3.10.3` (2026-12-10)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-17
 
 ## Popularity
 
-- **Stars**: 5,396 · **Forks**: 3,037 · **Open issues**: 8,863 · **Contributors**: 280
+- **Stars**: 5,397 · **Forks**: 3,039 · **Open issues**: 8,863 · **Contributors**: 280
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 3907 · **Open PRs**: 126 · **Closed issues**: 8281 · **Open issues**: 582 · **Commits**: 16828
+- **Releases**: 39 · **Merged PRs**: 3912 · **Open PRs**: 137 · **Closed issues**: 8281 · **Open issues**: 582 · **Commits**: 16831
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 2 | 180 | 62 | 17 | 19 | 70 |
-| last60d | 2026-10-18 | 3 | 467 | 72 | 62 | 43 | 277 |
-| 90d | 2026-09-18 | 5 | 751 | 79 | 112 | 69 | 419 |
-| last180d | 2026-06-20 | 7 | 1378 | 91 | 235 | 76 | 825 |
-| 360d | 2025-12-22 | 11 | 1872 | 100 | 318 | 79 | 1099 |
-| last720d | 2024-12-27 | 17 | 2747 | 110 | 1103 | 130 | 1523 |
+| 30d | 2026-11-18 | 2 | 161 | 72 | 15 | 19 | 73 |
+| last60d | 2026-10-19 | 3 | 453 | 82 | 60 | 43 | 280 |
+| 90d | 2026-09-19 | 5 | 749 | 90 | 111 | 69 | 422 |
+| last180d | 2026-06-21 | 7 | 1383 | 102 | 235 | 76 | 828 |
+| 360d | 2025-12-23 | 11 | 1875 | 111 | 318 | 79 | 1102 |
+| last720d | 2024-12-28 | 17 | 2752 | 121 | 1100 | 129 | 1526 |
 
 ## Distribution status
 
@@ -92,4 +92,4 @@ Install metadata for maven lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T05:58:45Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:03:08Z._
