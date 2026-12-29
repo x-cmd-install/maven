@@ -47,41 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,405 · **Forks**: 3,030 · **Open issues**: 8,877 · **Contributors**: 281
+- **Stars**: 5,405 · **Forks**: 3,028 · **Open issues**: 8,877 · **Contributors**: 281
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 3968 · **Open PRs**: 144 · **Closed issues**: 8512 · **Open issues**: 365 · **Commits**: 16860
+- **Releases**: 39 · **Merged PRs**: 3968 · **Open PRs**: 146 · **Closed issues**: 8512 · **Open issues**: 365 · **Commits**: 16860
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 154 | 75 | 8 | 24 | 54 |
-| last60d | 2026-10-29 | 3 | 433 | 93 | 50 | 44 | 252 |
-| 90d | 2026-09-29 | 4 | 737 | 99 | 113 | 71 | 413 |
-| last180d | 2026-07-01 | 7 | 1371 | 113 | 240 | 80 | 806 |
-| 360d | 2026-01-02 | 11 | 1924 | 120 | 324 | 83 | 1125 |
-| last720d | 2025-01-07 | 17 | 2796 | 129 | 1077 | 112 | 1551 |
-
-## Distribution status
-
-Reported by **253** distros on [repology.org](https://repology.org/project/maven). **16** are ✅ on the latest upstream release, **146** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.9.16` | ⚠️ outdated |
-| Debian 14 | `3.9.16` | ⚠️ outdated |
-| Debian 13 | `3.9.9` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.9.12` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.8.7` | ⚠️ outdated |
-| Arch | `3.10.2` | ⚠️ outdated |
-| Homebrew | `3.10.3` | ✅ latest |
-| Fedora rawhide | `3.9.11` | ⚠️ outdated |
-| Nix unstable | `3.10.2` | ⚠️ outdated |
-| Void | `3.10.3` | ✅ latest |
-| Alpine edge | `3.10.3` | ✅ latest |
-| openSUSE Tumbleweed | `3.10.2` | ⚠️ outdated |
+| 30d | 2026-11-29 | 1 | 152 | 75 | 8 | 22 | 54 |
+| last60d | 2026-10-30 | 3 | 429 | 95 | 48 | 42 | 252 |
+| 90d | 2026-09-30 | 4 | 732 | 101 | 109 | 70 | 413 |
+| last180d | 2026-07-02 | 7 | 1370 | 115 | 240 | 80 | 806 |
+| 360d | 2026-01-03 | 11 | 1924 | 122 | 324 | 83 | 1125 |
+| last720d | 2025-01-08 | 17 | 2795 | 131 | 1069 | 112 | 1545 |
 
 ## Improve this data
 
@@ -92,4 +73,4 @@ Install metadata for maven lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T05:58:23Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:56:28Z._
