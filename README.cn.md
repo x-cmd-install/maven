@@ -26,13 +26,13 @@ x install maven
 
 ## OpenSSF Scorecard 评分
 
-总评分: **7.2 / 10**
+总评分: **6.5 / 10**
 
 评分最低的几项:
 
+- **Code-Review** (2/10) — Found 5/21 approved changesets -- score normalized to 2
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## 源代码
 
@@ -43,26 +43,26 @@ x install maven
 ## 发布
 
 - **最新版本**: `maven-3.10.3` (2026-12-10)
-- **最近提交**: 2026-12-30
+- **最近提交**: 2026-12-31
 
 ## 流行度
 
-- **Star**: 5,411 · **Fork**: 3,027 · **开放 issue**: 8,879 · **贡献者**: 281
+- **Star**: 5,413 · **Fork**: 3,030 · **开放 issue**: 8,879 · **贡献者**: 281
 
 ## 累计统计
 
-- **发布数**: 39 · **已合并 PR**: 3981 · **开放 PR**: 143 · **已关闭 issue**: 8512 · **开放 issue**: 367 · **提交数**: 16868
+- **发布数**: 39 · **已合并 PR**: 3986 · **开放 PR**: 145 · **已关闭 issue**: 8513 · **开放 issue**: 366 · **提交数**: 16870
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 140 | 66 | 6 | 21 | 62 |
-| last60d | 2026-11-01 | 3 | 435 | 91 | 47 | 44 | 260 |
-| 90d | 2026-10-02 | 3 | 733 | 98 | 108 | 72 | 421 |
-| last180d | 2026-07-04 | 7 | 1375 | 112 | 239 | 82 | 814 |
-| 360d | 2026-01-05 | 11 | 1936 | 119 | 323 | 85 | 1133 |
-| last720d | 2025-01-10 | 17 | 2802 | 128 | 1061 | 114 | 1549 |
+| 30d | 2026-12-02 | 1 | 145 | 66 | 7 | 20 | 65 |
+| last60d | 2026-11-02 | 3 | 428 | 93 | 45 | 43 | 263 |
+| 90d | 2026-10-03 | 3 | 737 | 100 | 107 | 71 | 424 |
+| last180d | 2026-07-05 | 7 | 1378 | 114 | 240 | 81 | 817 |
+| 360d | 2026-01-06 | 11 | 1938 | 121 | 324 | 84 | 1136 |
+| last720d | 2025-01-11 | 17 | 2807 | 130 | 1058 | 113 | 1546 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ maven 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:00:20Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T06:32:27Z._

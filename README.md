@@ -26,13 +26,13 @@ Total: **377,119** lines of code across **6764** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.2 / 10**
+Overall score: **6.5 / 10**
 
 Lowest-scoring checks:
 
+- **Code-Review** (2/10) — Found 5/21 approved changesets -- score normalized to 2
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## Source
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `maven-3.10.3` (2026-12-10)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 
 ## Popularity
 
-- **Stars**: 5,411 · **Forks**: 3,027 · **Open issues**: 8,879 · **Contributors**: 281
+- **Stars**: 5,413 · **Forks**: 3,030 · **Open issues**: 8,879 · **Contributors**: 281
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 3981 · **Open PRs**: 143 · **Closed issues**: 8512 · **Open issues**: 367 · **Commits**: 16868
+- **Releases**: 39 · **Merged PRs**: 3986 · **Open PRs**: 145 · **Closed issues**: 8513 · **Open issues**: 366 · **Commits**: 16870
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 140 | 66 | 6 | 21 | 62 |
-| last60d | 2026-11-01 | 3 | 435 | 91 | 47 | 44 | 260 |
-| 90d | 2026-10-02 | 3 | 733 | 98 | 108 | 72 | 421 |
-| last180d | 2026-07-04 | 7 | 1375 | 112 | 239 | 82 | 814 |
-| 360d | 2026-01-05 | 11 | 1936 | 119 | 323 | 85 | 1133 |
-| last720d | 2025-01-10 | 17 | 2802 | 128 | 1061 | 114 | 1549 |
+| 30d | 2026-12-02 | 1 | 145 | 66 | 7 | 20 | 65 |
+| last60d | 2026-11-02 | 3 | 428 | 93 | 45 | 43 | 263 |
+| 90d | 2026-10-03 | 3 | 737 | 100 | 107 | 71 | 424 |
+| last180d | 2026-07-05 | 7 | 1378 | 114 | 240 | 81 | 817 |
+| 360d | 2026-01-06 | 11 | 1938 | 121 | 324 | 84 | 1136 |
+| last720d | 2025-01-11 | 17 | 2807 | 130 | 1058 | 113 | 1546 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for maven lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:00:20Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:32:26Z._
