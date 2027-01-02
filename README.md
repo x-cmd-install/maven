@@ -43,26 +43,45 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `maven-3.10.3` (2026-12-10)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-01
 
 ## Popularity
 
-- **Stars**: 5,413 · **Forks**: 3,030 · **Open issues**: 8,879 · **Contributors**: 281
+- **Stars**: 5,415 · **Forks**: 3,030 · **Open issues**: 8,881 · **Contributors**: 281
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 3986 · **Open PRs**: 145 · **Closed issues**: 8513 · **Open issues**: 366 · **Commits**: 16870
+- **Releases**: 39 · **Merged PRs**: 3990 · **Open PRs**: 150 · **Closed issues**: 8513 · **Open issues**: 368 · **Commits**: 16871
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 145 | 66 | 7 | 20 | 65 |
-| last60d | 2026-11-02 | 3 | 428 | 93 | 45 | 43 | 263 |
-| 90d | 2026-10-03 | 3 | 737 | 100 | 107 | 71 | 424 |
-| last180d | 2026-07-05 | 7 | 1378 | 114 | 240 | 81 | 817 |
-| 360d | 2026-01-06 | 11 | 1938 | 121 | 324 | 84 | 1136 |
-| last720d | 2025-01-11 | 17 | 2807 | 130 | 1058 | 113 | 1546 |
+| 30d | 2026-12-03 | 1 | 139 | 69 | 6 | 22 | 66 |
+| last60d | 2026-11-03 | 3 | 420 | 98 | 39 | 43 | 264 |
+| 90d | 2026-10-04 | 3 | 735 | 105 | 106 | 73 | 425 |
+| last180d | 2026-07-06 | 7 | 1380 | 119 | 240 | 83 | 818 |
+| 360d | 2026-01-07 | 11 | 1937 | 126 | 324 | 86 | 1137 |
+| last720d | 2025-01-12 | 17 | 2810 | 135 | 1056 | 115 | 1547 |
+
+## Distribution status
+
+Reported by **251** distros on [repology.org](https://repology.org/project/maven). **18** are ✅ on the latest upstream release, **144** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `3.9.16` | ⚠️ outdated |
+| Debian 14 | `3.9.16` | ⚠️ outdated |
+| Debian 13 | `3.9.9` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.9.12` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.8.7` | ⚠️ outdated |
+| Arch | `3.10.3` | ✅ latest |
+| Homebrew | `3.10.3` | ✅ latest |
+| Fedora rawhide | `3.9.11` | ⚠️ outdated |
+| Nix unstable | `3.10.2` | ⚠️ outdated |
+| Void | `3.10.3` | ✅ latest |
+| Alpine edge | `3.10.3` | ✅ latest |
+| openSUSE Tumbleweed | `3.10.2` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +92,4 @@ Install metadata for maven lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:32:26Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:53:41Z._
