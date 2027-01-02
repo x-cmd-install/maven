@@ -2,26 +2,26 @@ about:
   description: "Apache Maven core"
   license: Apache-2.0
   homepage: https://maven.apache.org/ref/current
-  head: 0f78a42
+  head: 63b9492
   archived: false
   latestVersion: "maven-3.10.3"
   latestRelease: "maven-3.10.3"
   latestPrerelease: "maven-4.0.0-rc-7"
-  collectedAt: 2027-01-01T06:31:48Z
+  collectedAt: 2027-01-02T05:53:19Z
 timeline:
   created: 2009-05-21
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-01
   lastVersion: 2026-12-10
   lastRelease: 2026-12-10
   lastPrerelease: 2026-09-24
 popularity:
-  star: 5413
+  star: 5415
   watcher: 220
   fork: 3030
   release: 39
   contributor: 281
-  pullRequest: 5520
-  issue: 8879
+  pullRequest: 5529
+  issue: 8881
 language:
   Java: 17926311
   Shell: 75157
@@ -33,63 +33,63 @@ language:
 totalBytes: 18047969
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 1
-    mergedPR: 145
-    openPR: 66
-    closedIssue: 7
-    openIssue: 20
-    commit: 65
+    mergedPR: 139
+    openPR: 69
+    closedIssue: 6
+    openIssue: 22
+    commit: 66
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 3
-    mergedPR: 428
-    openPR: 93
-    closedIssue: 45
+    mergedPR: 420
+    openPR: 98
+    closedIssue: 39
     openIssue: 43
-    commit: 263
+    commit: 264
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 3
-    mergedPR: 737
-    openPR: 100
-    closedIssue: 107
-    openIssue: 71
-    commit: 424
+    mergedPR: 735
+    openPR: 105
+    closedIssue: 106
+    openIssue: 73
+    commit: 425
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 7
-    mergedPR: 1378
-    openPR: 114
+    mergedPR: 1380
+    openPR: 119
     closedIssue: 240
-    openIssue: 81
-    commit: 817
+    openIssue: 83
+    commit: 818
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 11
-    mergedPR: 1938
-    openPR: 121
+    mergedPR: 1937
+    openPR: 126
     closedIssue: 324
-    openIssue: 84
-    commit: 1136
+    openIssue: 86
+    commit: 1137
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 17
-    mergedPR: 2807
-    openPR: 130
-    closedIssue: 1058
-    openIssue: 113
-    commit: 1546
+    mergedPR: 2810
+    openPR: 135
+    closedIssue: 1056
+    openIssue: 115
+    commit: 1547
 total:
   release: 39
-  mergedPR: 3986
-  openPR: 145
+  mergedPR: 3990
+  openPR: 150
   closedIssue: 8513
-  openIssue: 366
-  commit: 16870
+  openIssue: 368
+  commit: 16871
 ---
 path: /home/runner/.x-repo/github.com/apache/maven
-collectedAt: 2027-01-01T06:32:05Z
+collectedAt: 2027-01-02T05:53:32Z
 loc:
   Java:
     code: 272648
